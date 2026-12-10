@@ -27,4 +27,4 @@
 
 ### Research Team
 
-Developed by **Yuan Xu** ([ORCID: 0009-0007-7651-4226](https://orcid.org/0009-0007-7651-4226), College of Computer and Cyber Security) and **Prof. Kai Zhao** ([ORCID: 0000-0003-0468-2128](https://orcid.org/0000-0003-0468-2128), College of Life Sciences) at **Fujian Normal University**, focused on horticultural floral-scent biochemistry, enzyme discovery, and structure-guided biocatalyst design.
+Developed by **Yaqi Wu**\* ([ORCID: 0009-0002-4357-1324](https://orcid.org/0009-0002-4357-1324)), **Yuan Xu**\* ([ORCID: 0009-0007-7651-4226](https://orcid.org/0009-0007-7651-4226), College of Computer and Cyber Security) (\*co-first authors), and **Prof. Kai Zhao** ([ORCID: 0000-0003-0468-2128](https://orcid.org/0000-0003-0468-2128), College of Life Sciences) at **Fujian Normal University**, focused on horticultural floral-scent biochemistry, enzyme discovery, and structure-guided biocatalyst design.
